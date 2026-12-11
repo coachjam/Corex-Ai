@@ -1,4 +1,4 @@
-#Claude Code To Corex Code 
+# Claude Code To Corex Code 
 ## Directory Structure
 
 ```text
